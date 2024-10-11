@@ -90,8 +90,6 @@ Now we can use daisy ui classes in our project
 
 ## Install storybook
 
-## Install svelte store
-
 npx storybook@latest init
 https://storybook.js.org/docs/get-started/frameworks/sveltekit?renderer=svelte
 
@@ -99,5 +97,15 @@ now we have a storybook folder in rourte dir.
 1- here in main.ts add your file path where you will create stories
 2- in preview.ts, add this otherwise css classes will not work
 import '../src/app.css';
+can also add tag here so it will create docs for us
+
+Done setup in TextField component. just run 'npm run storybook' in terminal.
+http://localhost:6006/
+
+## Install svelte store
 
 ## add .env file
+
+## add folders
+
+in src/lib add - components, enums, interfaces,utils, stores, models and schemas folders
