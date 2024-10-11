@@ -91,6 +91,8 @@ Now we can use daisy ui classes in our project
 ## Install storybook
 
 npx storybook@latest init
+
+https://storybook.js.org/blog/storybook-for-svelte/
 https://storybook.js.org/docs/get-started/frameworks/sveltekit?renderer=svelte
 
 now we have a storybook folder in rourte dir.
@@ -103,6 +105,19 @@ Done setup in TextField component. just run 'npm run storybook' in terminal.
 http://localhost:6006/
 
 ## Install svelte store
+
+Note - we can directly use svelte store without installing it from
+https://svelte.dev/docs/svelte-store
+
+import { writable } from 'svelte/store';
+
+But, If in case you want to persist some data (so next time when you visit the site, it will remember it - ex -theme), for
+this we need a store package -
+https://github.com/joshnuss/svelte-persisted-store
+
+npm install svelte-persisted-store
+
+Now create a store.ts file inside lib folder - added 2 stores - one writable (userdatastore), another will be persisted in memory
 
 ## add .env file
 

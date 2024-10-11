@@ -61,5 +61,8 @@
 		"extends": [
 			"plugin:storybook/recommended"
 		]
+	},
+	"dependencies": {
+		"svelte-persisted-store": "^0.11.0"
 	}
 }
