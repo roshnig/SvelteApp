@@ -3,8 +3,14 @@ node_modules
 # Output
 .output
 .vercel
-/.svelte-kit
+**/.svelte-kit
+/package
 /build
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/coverage/
 
 # OS
 .DS_Store

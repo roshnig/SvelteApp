@@ -56,6 +56,18 @@ npm install --save-dev @testing-library/jest-dom
 npm install --save-dev @sveltejs/vite-plugin-svelte
 npm install --save-dev jsdom
 npm install --save-dev vitest-fetch-mock
+npm i @vitest/coverage-v8
+
+we need to do some extra setups for testing
+add vitest-setup.js file. Inside this file I have configured
+testIdAttribute: 'data-test' as well
+
+- update vite.config file as well - to include vitest related configuration and coverage etc
+
+- added lines 4-6 in tsconfig.json file
+
+Added some more packages -
+npm install vitest-canvas-mock -D //I think used for charts
 
 ## Install tailwind
 
@@ -76,6 +88,9 @@ Create a ./src/routes/+layout.svelte file and import the newly-created app.css f
 
 now we are ready to use tailwind classes
 
+npm i tailwind-merge // this is optional to merge tailwind classes
+npm install -D @tailwindcss/typography //optional - https://github.com/tailwindlabs/tailwindcss-typography
+
 ## Install daisyui
 
 external library - like bootstrap, we can use ready to use classes in our code
@@ -87,6 +102,18 @@ npm install -D daisyui
 In tailwind config add plugin - daisyui
 
 Now we can use daisy ui classes in our project
+
+## Install material icons for icons
+
+npm i svelte-material-icons
+
+## Install jsonweb token for authentication
+
+npm i @types/jsonwebtoken
+
+## Install zod for schema validation
+
+npm i zod
 
 ## Install storybook
 
@@ -119,8 +146,16 @@ npm install svelte-persisted-store
 
 Now create a store.ts file inside lib folder - added 2 stores - one writable (userdatastore), another will be persisted in memory
 
+## updated gitignore file
+
 ## add .env file
 
 ## add folders
 
 in src/lib add - components, enums, interfaces,utils, stores, models and schemas folders
+assets - here we have images folder to add any image.
+backend - here we will have our generic function to connect with backend (one api function only)
+
+inside src folder add -
+app.css
+hooks.server.ts - this will handles navigation to all routes in our app (if token expired or live etc)
