@@ -1,0 +1,12 @@
+*** done setup inside tailwind css- added daisyui theme there.
+
+https://daisyui.com/docs/themes/
+
+# Inside static folder, create a theme folder
+ - add a dark.css file
+  - add a light.css file
+   - add a system.css file
+
+# added custom colors in tailwind.css
+
+# in app.html, add calss for html body 

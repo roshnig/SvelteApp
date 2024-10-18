@@ -1,3 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap');
+/* @import 'leaflet/dist/leaflet.css'; */
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+	:root {
+		background-color: daisy-ui-base-base-100;
+	}
+
+	html {
+		font-family: 'Oxanium', sans-serif;
+		font-optical-sizing: auto;
+		font-weight: 300;
+		font-size: normal;
+		overflow: hidden; /*needed to keep header & footer fixed */
+	}
+
+	.main {
+		width: 100%;
+	}
+
+	header {
+		height: 3.2rem;
+		position: fixed; /*needed to keep header fixed */
+		top: 0; /*needed to keep header fixed */
+		width: 100%;
+		z-index: 1500; /*needed to layer over for leaflet map */
+	}
+
+	footer {
+		position: fixed; /*needed to keep footer fixed */
+		bottom: 0; /*needed to keep footer fixed */
+		z-index: 1500; /*needed to layer over for leaflet map */
+	}
+
+	h1 {
+		font-family: 'Oxanium', sans-serif;
+		font-optical-sizing: auto;
+		font-weight: 500;
+		font-size: normal;
+	}
+
+	body {
+		overflow-x: hidden;
+	}
+}
+
+/* .leaflet-popup-content {
+    width: 210px;
+} */

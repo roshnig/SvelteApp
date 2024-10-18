@@ -53,10 +53,13 @@ in package.json script add port -
 vitest is bedefault installed but need to install below packages -
 npm install --save-dev @testing-library/svelte
 npm install --save-dev @testing-library/jest-dom
+npm i @testing-library/user-event -D
 npm install --save-dev @sveltejs/vite-plugin-svelte
 npm install --save-dev jsdom
 npm install --save-dev vitest-fetch-mock
 npm i @vitest/coverage-v8
+
+npm i @types/jest
 
 we need to do some extra setups for testing
 add vitest-setup.js file. Inside this file I have configured
@@ -109,11 +112,13 @@ npm i svelte-material-icons
 
 ## Install jsonweb token for authentication
 
-npm i @types/jsonwebtoken
+npm i jsonwebtoken
+npm i @types/jsonwebtoken -D
 
 ## Install zod for schema validation
 
-npm i zod
+npm i zod -D
+npm i sveltekit-superforms -D //for validations
 
 ## Install storybook
 
@@ -146,6 +151,54 @@ npm install svelte-persisted-store
 
 Now create a store.ts file inside lib folder - added 2 stores - one writable (userdatastore), another will be persisted in memory
 
+## Grid layout for dashboard
+
+npm i svelte-grid
+npm install svelte-grid-extended
+
+## Install chart.js
+
+npm i chart.js
+npm install --save @types/chart.js -D
+npm i chartjs-adapter-date-fns
+npm i chartjs-plugin-autocolors //automatically generate colors for charts
+
+## Install map
+
+npm i leaflet
+npm i @types/leaflet -D
+
+## Extra packages - i haven't installed yet
+
+npm i @eslint/js -D
+npm i @types/eslint\_\_js -D
+npm i @typescript-eslint/eslint-plugin -D
+
+npm i @types/node -D
+npm i @vitest/browser -D
+npm i @vitest/ui -D
+
+npm i @axe-core/playwright -D
+npm i @popperjs/core // for tooltip positioning
+
+npm i d3 //chart library
+npm i @joergdietrich/leaflet.terminator //for daynight overaly on map
+
+//for production - trying
+npm i dotenv
+npm i i
+npm npm
+
+## Extra lines in package.json, I haven't added
+
+"files":["dist"],
+"svelte": "dist/index.js",
+"exports": {
+".":{
+"svelte": "./dist/index.js"
+}
+}
+
 ## updated gitignore file
 
 ## add .env file
@@ -159,3 +212,14 @@ backend - here we will have our generic function to connect with backend (one ap
 inside src folder add -
 app.css
 hooks.server.ts - this will handles navigation to all routes in our app (if token expired or live etc)
+
+## Static folder
+
+added theme folder here
+can replace favicon.png (will be shown in browser tab) with our own png and then rename that file as favicon.png
+
+## src/lib/assets/images
+
+here we can add our logo images if required.
+
+## added error.html page

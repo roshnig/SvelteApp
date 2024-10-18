@@ -1,0 +1,30 @@
+*******  app.d.ts ******
+This file is there by default. In sveltekit we can store locals which can be accessed inside server side pages.
+Here we have defined interface for these locals. we are going to store username and user roles only.
+
+***** app.css file *********
+here imported google oxanium font and added some basic styles - some commented code for leaflet map
+
+**********  ****
+Vitest setup.js - completed
+
+Vite.config.ts - done
+
+tsconfig.json - done - minor variations here
+
+Added jsconfig.json - not sure if really required
+
+svelte.config - no change required here - for prod will need to replace line1 with line 2 and install node/adapter package
+
+tailwind.config - working - main done
+
+postcss.config.cjs - I have not replaced this (not sure if required to change)
+
+playwright.config.ts - I haven't changed yet
+
+eslint.config - not changed yet
+need to add .eslintrc.cjs file
+need to add .eslintignore file
+
+package.json - 
+"@sveltejs/adapter-auto": "^3.0.0",    // for production need to replace - "@sveltejs/adapter-node": "^5.2.2",

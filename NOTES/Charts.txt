@@ -1,0 +1,17 @@
+****************** In app.css ***************
+
+** we will need to import leaflet.css file
+@import 'leaflet/dist/leaflet.css';
+
+**
+.leaflet-popup-content {
+    width: 210px;
+}
+
+******************IN vite.config.ts, uncomment these lines. This is for tests******************
+
+server: {
+			// dep: {
+			// 	inline: ['vitest-canvas-mock']
+			// }
+		}
