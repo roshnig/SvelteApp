@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap');
-/* @import 'leaflet/dist/leaflet.css'; */
+@import 'leaflet/dist/leaflet.css';
 
 @tailwind base;
 @tailwind components;
@@ -48,6 +48,6 @@
 	}
 }
 
-/* .leaflet-popup-content {
-    width: 210px;
-} */
+.leaflet-popup-content {
+	width: 210px;
+}

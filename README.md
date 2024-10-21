@@ -174,7 +174,7 @@ npm i @eslint/js -D
 npm i @types/eslint\_\_js -D
 npm i @typescript-eslint/eslint-plugin -D
 
-npm i @types/node -D
+npm i @types/node -D - added now
 npm i @vitest/browser -D
 npm i @vitest/ui -D
 
@@ -185,8 +185,8 @@ npm i d3 //chart library
 npm i @joergdietrich/leaflet.terminator //for daynight overaly on map
 
 //for production - trying
-npm i dotenv
-npm i i
+npm i dotenv = added now
+npm i i - added now
 npm npm
 
 ## Extra lines in package.json, I haven't added
@@ -198,6 +198,13 @@ npm npm
 "svelte": "./dist/index.js"
 }
 }
+
+removed below, need to add below - type: module
+// "eslintConfig": {
+// "extends": [
+// "plugin:storybook/recommended"
+// ]
+// },
 
 ## updated gitignore file
 

@@ -1,0 +1,6 @@
+Added layout pages but it will not work until we will complete hooks.ts file
+this file is responsible for sending users on correct page
+
+deleted index.ts file and index.test.ts file
+
+deleted stories folder inside src

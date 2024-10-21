@@ -23,9 +23,9 @@ export default defineConfig({
 		include: ['src/**/*.{test,spec}.{js,ts}'],
 		exclude: [...configDefaults.exclude, 'tests'],
 		server: {
-			// dep: {
-			// 	inline: ['vitest-canvas-mock']
-			// }
+			deps: {
+				inline: ['vitest-canvas-mock']
+			}
 		}
 	},
 	server: {

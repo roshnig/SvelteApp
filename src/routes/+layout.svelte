@@ -1,5 +1,5 @@
-<script>
+<!-- <script>
 	import '../app.css';
-</script>
+</script> -->
 
 <slot />

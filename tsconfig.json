@@ -12,8 +12,8 @@
 		"sourceMap": true,
 		"strict": true,
 		"strictNullChecks": false,
-		"esModuleInterop": true //in project this is not there
-		//"target": "ES6"   //in our project we have this
+		//"esModuleInterop": true, //in project this is not there
+		"target": "ES6" //in our project we have this
 	}
 	// Path aliases are handled by https://kit.svelte.dev/docs/configuration#alias
 	// except $lib which is handled by https://kit.svelte.dev/docs/configuration#files
