@@ -26,9 +26,9 @@
 
 <Story
 	name="standard text field -xs"
-	args={{ id: 'test', label: 'Name', size: ComponentSize.XSmall }}
+	args={{ id: 'test', label: 'Name', name: 'name',  size: ComponentSize.XSmall }}
 />
 <Story
 	name="standard text field with placeholder"
-	args={{ id: 'test', label: 'Name', size: ComponentSize.XSmall, placeholder: 'i am custom ph..' }}
+	args={{ id: 'test', name='password', label: 'Name', size: ComponentSize.XSmall, placeholder: 'i am custom ph..' }}
 />

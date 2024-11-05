@@ -6,7 +6,13 @@ import { masterFetch } from '$lib/backend/api';
 import { clearToken, storeJWT } from '$lib/backend/authUtils';
 import type { UserInfoModel } from '$lib/models/auth/UserInfoModel';
 
-const unprotectedRoutes: string[] = ['/login', '/']; //, '/logout', '/reset-password', '/signup'
+const unprotectedRoutes: string[] = [
+	'/login',
+	'/logout',
+	'/reset-password',
+	'/signup',
+	'/testpage'
+];
 
 export const handle: Handle = async ({ event, resolve }) => {
 	const accessToken: string | null = event.cookies.get('accessToken');
@@ -25,6 +31,7 @@ export const handle: Handle = async ({ event, resolve }) => {
 			return redirect(303, '/login');
 		}
 	}
+	return resolve(event);
 };
 
 async function refreshOrClearToken(cookies: Cookies, locals: App.Locals, token: string) {

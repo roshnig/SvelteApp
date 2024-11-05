@@ -2,6 +2,5 @@ export enum ComponentSize {
 	XSmall = 'XSmall',
 	Small = 'Small',
 	Medium = 'Medium',
-	Large = 'Large',
-	XLarge = 'XLarge'
+	Large = 'Large'
 }
