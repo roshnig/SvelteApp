@@ -16,7 +16,7 @@
    const sizeClasses = {
     [ComponentSize.XSmall]: 'btn-xs text-xs',
     [ComponentSize.Small]: 'btn-sm text-sm',
-    [ComponentSize.Medium]: 'btn-md text-md',
+    [ComponentSize.Medium]: 'btn-md text-base',
     [ComponentSize.Large]: 'btn-lg text-lg'
    }
 

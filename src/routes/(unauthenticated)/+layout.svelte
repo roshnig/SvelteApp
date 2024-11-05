@@ -10,9 +10,9 @@
     <title>{appTitle}</title>
 </svelte:head>
 
-<nav class="flex justify-between">
+<header class="bg-base-300 m-0 p-0">
   <SiteTitle/>
-</nav>
+</header>
 
 <slot />
 

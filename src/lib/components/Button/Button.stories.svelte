@@ -38,6 +38,8 @@
 <Story name="Secondary small size" args={{ variant: 'secondary', size: ComponentSize.Small }}/>
 
 <Story name="loading small size" args={{ loading: true, size: ComponentSize.Small }}/>
+<Story name="loading Medium size" args={{ loading: true, size: ComponentSize.Medium }}/>
+
 
 <Story name="Disabled small size" args={{ disabled: true, size: ComponentSize.Small }}/>
 

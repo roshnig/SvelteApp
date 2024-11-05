@@ -11,6 +11,11 @@ export const load = async () => {
 	return { loginForm };
 };
 
+/* IMP - If will add common server.ts file for this route, these actions won't work. But above load function will work.
+         for now I am adding server.ts file in this unauthenticated folder. which ideally should be inside
+		 authenticated route just in that route, we will need to pass token but here we don't need token.
+	so if you want these action to work, remove server.ts file from this folder
+ */
 export const actions = {
 	default: async ({ request, cookies }) => {
 		const loginForm = await superValidate(request, zod(AuthRequestSchema));
@@ -19,28 +24,27 @@ export const actions = {
 
 		let responseData: AuthResponseJson;
 
-		// try {
-		// 	responseData = await masterFetch({
-		// 		endpoint: '/users/auth',
-		// 		method: 'POST',
-		// 		body: JSON.stringify(loginForm.data),
-		// 		timeoutMs: 5000
-		// 	});
-		// } catch (error) {
-		// 	if (error instanceof MasterError) {
-		// 		if (!error.message) {
-		// 			error.message =
-		// 				'unexpected server error. Pls try again shortly or contact your administrator.';
-		// 		}
-		// 		return message(loginForm, error.message);
-		// 	}
-		// 	return message(loginForm, 'Unexpeced server error pls contact ur administrator');
-		// }
+		try {
+			responseData = await masterFetch({
+				endpoint: '/users/auth',
+				method: 'POST',
+				body: JSON.stringify(loginForm.data),
+				timeoutMs: 5000
+			});
+		} catch (error) {
+			// if (error instanceof MasterError) {
+			// 	if (!error.message) {
+			// 		error.message =
+			// 			'unexpected server error. Pls try again shortly or contact your administrator.';
+			// 	}
+			// 	return message(loginForm, error.message);
+			// }
+			// return message(loginForm, 'Unexpeced server error pls contact ur administrator');
+
+			redirect(303, '/testpage'); // remove this later and uncomment below lines
+		}
 
 		// storeJWT(cookies, responseData.jwttoken);
-
 		// redirect(303, '/');
-
-		redirect(303, '/testpage'); //uncomment above and remove this later
 	}
 };

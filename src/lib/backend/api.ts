@@ -33,7 +33,7 @@ export class MasterError extends Error {
 
 export interface ApiFetchParams {
 	endpoint: string;
-	method: 'GET' | 'POST' | 'PATCH' | 'DELETE';
+	method: 'GET' | 'POST' | 'PATCH' | 'DELETE' | 'PUT';
 	body?: string | FormData; //formdata when uploading a file
 	jwt?: string;
 	timeoutMs?: number;
