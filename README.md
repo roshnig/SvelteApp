@@ -230,3 +230,7 @@ can replace favicon.png (will be shown in browser tab) with our own png and then
 here we can add our logo images if required.
 
 ## added error.html page
+
+# IMPORTANT
+
+as of now in hook.js file I have commented refresh token logic. that needs to be fixed

@@ -1,10 +1,10 @@
-//import type { JwtPayload } from '$lib/models/auth/AuthModel';
-import { type JwtPayload } from 'jsonwebtoken';
+import type { JwtPayload } from '$lib/models/auth/AuthModel';
+//import { type JwtPayload } from 'jsonwebtoken';
 import { error, type Cookies } from '@sveltejs/kit';
 import jwt from 'jsonwebtoken';
 
 export function storeJWT(cookies: Cookies, accessToken: string): void {
-	const { exp } = jwt.decode(accessToken) as JwtPayload; //as unknown was not there
+	const { exp } = jwt.decode(accessToken) as unknown as JwtPayload; //as unknown was not there
 	cookies.set('accessToken', accessToken, {
 		httpOnly: true,
 		path: '/',
@@ -15,7 +15,7 @@ export function storeJWT(cookies: Cookies, accessToken: string): void {
 }
 
 export function protectRoute(userRoles: string[], requiredRoles: string[]) {
-	if (!userRoles || !requiredRoles.every((requiredRole) => userRoles.includes(requiredRole))) {
+	if (!userRoles || !requiredRoles.some((requiredRole) => userRoles.includes(requiredRole))) {
 		error(401, 'You are not authorised to view this page');
 	}
 }

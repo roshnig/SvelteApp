@@ -7,8 +7,9 @@ import { json } from '@sveltejs/kit';
    Here all GET/POST/PUT calls from clientside component will be automatically come to this page to fetch data for client.
 */
 export const GET = async ({ request, cookies }) => {
+	console.log(request.url);
 	const endpoint = request.url.split('/?').pop();
-	console.log(endpoint);
+	console.log('******* endpoint', endpoint);
 
 	try {
 		const data = await masterFetch({
@@ -34,11 +35,12 @@ export const POST = async ({ request, cookies }) => {
 	console.log(endpoint);
 
 	let body;
-	if (endpoint === '/custom/fileupload') {
+	// if (endpoint === '/custom/fileupload') {
+	if (endpoint === 'clients/uploadfile') {
 		const formData = await request.formData();
 		const file = formData.get('file') as File;
 		body = new FormData();
-		body.append('file', file); // in case of upload file
+		body.append('file', file); // in case of upload file, we need to send file
 	} else {
 		body = await request.json();
 		body = JSON.stringify(body);

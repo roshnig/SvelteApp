@@ -51,14 +51,14 @@
    $: variantClass = $$props.variant === 'secondary'? variantClasses.secondary: variantClasses.primary;
 
    $: buttonClass = twMerge(
-    'btn bg-gradient-to-b flex justify-evenly',
+    'btn bg-gradient-to-b flex justify-evenly w-full',  //later added w-full
     variantClass,
     stylingClass,
     sizeClasses[size],
     $$props.class   // this will enable to pass extra classes inside component itself
    )
 
-   $: textClass = twMerge('flex-1', alignLeftClass);
+   $: textClass = twMerge('flex-1 overflow-hidden text-ellipsis whitespace-nowrap', alignLeftClass); //added later overflow-hidden text-ellipsis whitespace-nowrap
    $: svgClass = twMerge(`w-6 h-6 [&>svg]:w-full [&>svg]:h-full`, hiddenClass)
    
 </script>

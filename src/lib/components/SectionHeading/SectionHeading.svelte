@@ -4,7 +4,7 @@
 
     const baseClasses = 'w-full flex items-center rounded-none';
     const variantClasses = {
-        header: `${baseClasses} h-10 bg-secondary text-lg uppercase justify-center text-white`,
+        header: `${baseClasses} h-10 bg-secondary text-lg uppercase justify-center text-white fixed top-[3rem] z-[1500]`,
         boxheader: `${baseClasses} h-6 bg-primary text-xs justify-center text-white`,
         formsetHeading: `${baseClasses} h-6 uppercase text-sm justify-start`
     }

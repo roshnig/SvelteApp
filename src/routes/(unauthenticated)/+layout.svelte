@@ -1,7 +1,6 @@
 <script lang="ts">
 	import '../../app.css';
-	import { page } from '$app/stores';
-  import SiteTitle from '$lib/components/site-title/SiteTitle.svelte';
+	import SiteTitle from '$lib/components/site-title/SiteTitle.svelte';
 
 	 const appTitle = 'MyApp';  //will display in browser tab
 </script>

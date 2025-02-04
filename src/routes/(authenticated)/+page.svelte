@@ -1,7 +1,7 @@
-<script lang="ts">
-</script>
+<!-- <script lang="ts">
+</script> -->
 
 <main>
-	<h1>hello from authenticated page</h1>
-	<!-- <Grid /> -->  // this is going to be dashboard with grid
+	<h1 class="m-20">hello from authenticated page</h1>
+	<!-- <Grid /> -->  
 </main>

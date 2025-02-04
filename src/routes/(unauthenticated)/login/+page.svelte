@@ -10,6 +10,9 @@
 	export let data;
 	const {form, message, delayed, enhance} = superForm(data.loginForm, {resetForm: false})
 
+	//replace line 33 value with -  <!-- bind:value={$form.username}  -->
+	//replace line 45 with bind:value={$form.password}
+
 </script>
 
 <main class="flex items-center justify-center max-h-screen" data-test='login-page'>
@@ -28,7 +31,7 @@
 			  label='Username' 
 			  name='username' 
 			  required
-			  bind:value={$form.username}
+			  value='rg@gmail.com'			
 			  variant='login'
 			/>
 	  </div>
@@ -40,7 +43,7 @@
 			  name='password' 
 			  type='password'
 			  required
-			  bind:value={$form.password}
+			  value="rytiiyi"
 			  variant='login'
 		   />
 	  </div>

@@ -5,7 +5,7 @@
 
     export let data;   //this is returned data from load method
     const users: UserData[] = data.userData as UserData[];
-    const roles: Role[] = data.roleData as Role[];
+   // const roles: Role[] = data.roleData as Role[];
 </script>
 
 <SectionHeading heading='User Management'/>

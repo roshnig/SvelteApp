@@ -6,13 +6,7 @@ import { masterFetch } from '$lib/backend/api';
 import { clearToken, storeJWT } from '$lib/backend/authUtils';
 import type { UserInfoModel } from '$lib/models/auth/UserInfoModel';
 
-const unprotectedRoutes: string[] = [
-	'/login',
-	'/logout',
-	'/reset-password',
-	'/signup',
-	'/testpage'
-];
+const unprotectedRoutes: string[] = ['/login', '/logout', '/reset-password', '/signup']; //'/testpage'
 
 export const handle: Handle = async ({ event, resolve }) => {
 	const accessToken: string | null = event.cookies.get('accessToken');
@@ -22,22 +16,22 @@ export const handle: Handle = async ({ event, resolve }) => {
 		return redirect(303, '/login');
 	}
 
-	//user is logged in
-	if (accessToken) {
-		await refreshOrClearToken(event.cookies, event.locals, accessToken);
+	// user is logged in   - //uncomment this in real scenario
+	// if (accessToken) {
+	// 	//await refreshOrClearToken(event.cookies, event.locals, accessToken); ////uncomment this in real scenario
 
-		//Token has expired and user is not on an unprotected route
-		if (!event.locals.userId && !unprotectedRoutes.includes(event.url.pathname)) {
-			return redirect(303, '/login');
-		}
-	}
+	// 	//Token has expired and user is not on an unprotected route
+	// 	if (!event.locals.userId && !unprotectedRoutes.includes(event.url.pathname)) {
+	// 		return redirect(303, '/login');
+	// 	}
+	// }
 	return resolve(event);
 };
 
 async function refreshOrClearToken(cookies: Cookies, locals: App.Locals, token: string) {
 	try {
 		const userDetails = await masterFetch<UserInfoModel>({
-			endpoint: '/users/me',
+			endpoint: 'users/me',
 			method: 'GET',
 			jwt: token,
 			timeoutMs: 5000
@@ -48,8 +42,10 @@ async function refreshOrClearToken(cookies: Cookies, locals: App.Locals, token: 
 		const { user_id, roles } = jwt.decode(userDetails.refreshToken) as JwtPayload;
 		locals.userId = user_id;
 		locals.roles = roles;
-	} catch {
+	} catch (err) {
 		//Token could not be refreshed (likely expired), clear it.
+		console.log('********** here **************');
+		console.error(err);
 		clearToken(cookies, locals);
 	}
 }
