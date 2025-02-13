@@ -1,0 +1,18 @@
+# We are using msw, so it will replace original apis call but we will need to mock each and every api response ourselves.
+   see mocks folder where we have added all msw setup and created only one file for user rotes api (login and refresh token).
+   later we will need to create more files (similar to mocks/handler/users.ts) for mocking other api responses in tests.
+
+# add MSW_ENABLED=false variable in env file.
+   this means in normal scenario, we want to listen our real apis in hooks.js file.
+   But if this flag is true, it means real api will be ignored and msw api response will be returned.
+   we can set this flag in playwright config (line 18) or in e2e script in package.json file.
+
+# do msw setup inside mocks folder.
+    we don't have sigup option in our app to create new users and save token for them so i have created 2 fake users wgich can
+    be used in all tests.(mocks/data/users/*.json)
+
+# Inside global setup, we are performing authentication for each role and saving authentication cookies in files (authCookie/*)
+ these files will be gennerated everytime we will run e2e tests, and will use these cookies in all e2e test files so we can skip 
+ login process inside these files.
+ If you want to test admin role, then use admin.json file cookies or other cookies as required.
+

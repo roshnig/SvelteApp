@@ -1,0 +1,24 @@
+{
+	"username": "testadmin",
+	"id": "user-admin",
+	"organisation": {
+		"id": "org-1",
+		"name": "org1",
+		"emailAddress": "org1@gmail.com",
+		"active": true
+	},
+	"roles": [
+		{
+			"id": "roleid-1",
+			"displayName": "User",
+			"internalName": "ROLE_USER",
+			"description": "Default user role"
+		},
+		{
+			"id": "roleid-2",
+			"displayName": "org1",
+			"internalName": "ROLE_ADMIN",
+			"description": "Admin role"
+		}
+	]
+}

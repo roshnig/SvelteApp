@@ -24,17 +24,19 @@
 	<TextField {...args}></TextField>
 </Template>
 
-<Story
-	name="login variant"
-	args={{ id: 'test', label: 'Name', variant: 'login' }}
-/>
+<Story name="login variant" args={{ id: 'test', label: 'Name', variant: 'login' }} />
 <Story
 	name="login variant -required"
 	args={{ id: 'test', label: 'Name', variant: 'login', required: true }}
 />
 <Story
 	name="login variant - helper text"
-	args={{ id: 'test', label: 'Name', variant: 'login', helperText: 'on click, input border and input field color will change' }}
+	args={{
+		id: 'test',
+		label: 'Name',
+		variant: 'login',
+		helperText: 'on click, input border and input field color will change'
+	}}
 />
 <Story
 	name="login variant - error"
@@ -46,16 +48,13 @@
 />
 <Story
 	name="login variant - custom placeholder"
-	args={{ id: 'test', label: 'Name', variant: 'login' , placeholder: 'pls enter your name'}}
+	args={{ id: 'test', label: 'Name', variant: 'login', placeholder: 'pls enter your name' }}
 />
 <Story
 	name="login variant -password type field"
-	args={{ id: 'test', label: 'Password', type:'password', variant: 'login' }}
+	args={{ id: 'test', label: 'Password', type: 'password', variant: 'login' }}
 />
-<Story
-	name="standard text field"
-	args={{ id: 'test', label: 'Name' }}
-/>
+<Story name="standard text field" args={{ id: 'test', label: 'Name' }} />
 <Story
 	name="standard text field -xs"
 	args={{ id: 'test', label: 'Name', size: ComponentSize.XSmall }}
@@ -66,23 +65,22 @@
 />
 <Story
 	name="standard text field - with helper text"
-	args={{ id: 'test', label: 'Unit', helperText:'(in cms)' }}
+	args={{ id: 'test', label: 'Unit', helperText: '(in cms)' }}
 />
 <Story
 	name="standard text field - with error"
 	args={{ id: 'test', label: 'Name', errorMessage: 'error msg here ...' }}
 />
-<Story
-	name="standard text field - required"
-	args={{ id: 'test', label: 'Name', required: true }}
-/>
-<Story
-	name="standard text field - without label"
-	args={{ id: 'test', required: true}}
-/>
+<Story name="standard text field - required" args={{ id: 'test', label: 'Name', required: true }} />
+<Story name="standard text field - without label" args={{ id: 'test', required: true }} />
 <Story
 	name="standard text field - without label - err & helptext"
-	args={{ id: 'test', required: true, helperText: 'I am helper text', errorMessage: 'err msg ....' }}
+	args={{
+		id: 'test',
+		required: true,
+		helperText: 'I am helper text',
+		errorMessage: 'err msg ....'
+	}}
 />
 <Story
 	name="standard text field - with formatter"

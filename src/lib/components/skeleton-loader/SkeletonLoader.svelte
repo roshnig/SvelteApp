@@ -1,1 +1,1 @@
-<div class='skeleton rounded-sm'>&nbsp;</div>
+<div class="skeleton rounded-sm">&nbsp;</div>

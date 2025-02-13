@@ -14,18 +14,12 @@
 </script>
 
 <Template let:args>
-	<SectionHeading {...args}/>
+	<SectionHeading {...args} />
 </Template>
 
-<Story
-	name="Header variant"
-	args={{ heading: 'test heading', variant: 'header' }}
-/>
+<Story name="Header variant" args={{ heading: 'test heading', variant: 'header' }} />
 
-<Story
-	name="Box Header variant"
-	args={{ heading: 'test box heading', variant: 'boxheader' }}
-/>
+<Story name="Box Header variant" args={{ heading: 'test box heading', variant: 'boxheader' }} />
 
 <Story
 	name="Formset Header variant"

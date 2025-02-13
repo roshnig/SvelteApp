@@ -4,7 +4,7 @@
 	import Navbar from '$lib/components/Navbar/Navbar.svelte';
 	import Footer from '$lib/components/Footer/Footer.svelte';
 
-	 const appTitle = 'MyApp';  //will display in browser tab
+	const appTitle = 'MyApp'; //will display in browser tab
 </script>
 
 <!-- <svelte:head>
@@ -12,7 +12,7 @@
 </svelte:head> -->
 
 <header class="bg-base-300 m-0 p-0">
-	<Navbar/>
+	<Navbar />
 </header>
 
 <slot />
@@ -22,4 +22,4 @@
 		authenticated page footer
 	</div>
 </footer> -->
-<Footer/>
+<Footer />
