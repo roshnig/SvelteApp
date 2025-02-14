@@ -6,6 +6,7 @@
 	import AccessIcon from 'svelte-material-icons/AccessPoint.svelte';
 	import AccountIcon from 'svelte-material-icons/AccountBox.svelte';
 	import SwitchTheme from '../SwitchTheme/SwitchTheme.svelte';
+	import SwitchRole from '../SwitchRole/SwitchRole.svelte';
 
 	//export let userroles = $page.data.roles;  //make user management page visible only for admin role users
 	// isUserManagementVisible = userroles.includes('ROLE_ADMIN') ? true : false;
@@ -70,6 +71,8 @@
 		{/each}
 	</div>
 	<div class="flex-1 flex justify-end">
+		<!-- Switch Roles Button-->
+		 <SwitchRole/>
 		<!-- Profile -->
 		<div class="dropdown pr-0 pl-0 z-10" on:focusout={handleDropdownFocusLoss}>
 			<button
@@ -105,8 +108,8 @@
 
 		<!-- Theme Switch -->
 		<SwitchTheme />
-		<!-- Notification -->
 
+		<!-- Notification -->
 		<div class="dropdown dropdown-end p-3" on:focusout={handleDropdownFocusLoss}>
 			<button>
 				<div class="indicator">
